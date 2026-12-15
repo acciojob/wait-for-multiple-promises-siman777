@@ -44,10 +44,17 @@ function Promises(currtime) {
             d1.textContent=ele.name;
             const d2=document.createElement("td");
             d2.textContent=parseFloat(ele.time-currtime).toFixed(3);
-
             newRow.append(d1,d2);
             table_body.appendChild(newRow);
 		})
+        const newRow=document.createElement("tr");
+        const d1=document.createElement("td");
+        d1.textContent="Total";
+        const d2=document.createElement("td");
+        d2.textContent=new Date().getSeconds()-currtime;
+        newRow.append(d1,d2);
+        table_body.appendChild(newRow)        
+
 	})
 	
 }
