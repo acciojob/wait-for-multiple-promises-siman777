@@ -37,7 +37,7 @@ function p3() {
 function Promises(currtime) {
 	Promise.all([p1(),p2(),p3()]).then((data)=>{
 		console.log(data);
-		table_body.textContent="";
+		table_body.innerHTML="";
 		data.forEach((ele)=>{
 			const newRow=document.createElement("tr");
             const d1=document.createElement("td");
